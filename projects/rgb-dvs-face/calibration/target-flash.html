@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<title>OV5647 + DVS 고정 화면 보정</title>
+<style>
+  html, body { margin:0; background:#fff; font-family:Arial,sans-serif; }
+  #toolbar { position:fixed; top:8px; left:8px; z-index:2; background:#fff;
+    border:1px solid #999; padding:8px; font-size:14px; }
+  button { font-size:18px; margin-left:5px; }
+  #target { display:block; margin:0 auto; }
+  .dot { animation:blink 160ms steps(1,end) infinite; }
+  @keyframes blink { 0%,49% { fill:#080808 } 50%,100% { fill:#777 } }
+</style>
+<div id="toolbar">두 카메라에 원 44개가 모두 보이게 하세요.
+  밝기만 변하고 원은 이동하지 않습니다.
+  <button id="smaller" aria-label="축소">−</button>
+  <button id="larger" aria-label="확대">+</button>
+  <span id="size"></span>
+</div>
+<svg id="target" viewBox="0 0 210 297" width="168mm" height="237.6mm"
+  xmlns="http://www.w3.org/2000/svg" role="img" aria-label="깜빡이는 비대칭 원 44개">
+  <rect width="210" height="297" fill="white"/>
+  <g id="dots"></g>
+  <path d="M 30 270 H 130 M 30 267 V 273 M 130 267 V 273"
+    stroke="black" fill="none" stroke-width="0.5"/>
+  <text x="80" y="279" text-anchor="middle" font-size="5">화면의 이 선을 자로 재서 길이를 알려주세요</text>
+</svg>
+<script>
+  const svg = document.getElementById('target');
+  const group = document.getElementById('dots');
+  const ns = 'http://www.w3.org/2000/svg';
+  for (let row=0; row<11; row++) for (let col=0; col<4; col++) {
+    const dot=document.createElementNS(ns,'circle');
+    dot.setAttribute('cx',42+(2*col+row%2)*18);
+    dot.setAttribute('cy',51+row*18);
+    dot.setAttribute('r',4.5);
+    dot.setAttribute('class','dot');
+    group.appendChild(dot);
+  }
+  let scale=0.8;
+  function resize() {
+    svg.setAttribute('width',`${210*scale}mm`);
+    svg.setAttribute('height',`${297*scale}mm`);
+    document.getElementById('size').textContent=`배율 ${Math.round(scale*100)}%`;
+  }
+  document.getElementById('smaller').onclick=()=>{scale=Math.max(.4,scale-.05);resize()};
+  document.getElementById('larger').onclick=()=>{scale=Math.min(1.2,scale+.05);resize()};
+  resize();
+</script>
+</html>

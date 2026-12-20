@@ -1,0 +1,19 @@
+# Python 3.12. torch/torchvision CPU and openface-test --no-deps are installed separately.
+numpy==1.26.4
+opencv-python==4.11.0.86
+Pillow==11.3.0
+scipy==1.17.1
+matplotlib==3.11.2
+pandas==3.0.6
+timm==1.0.32
+scikit-image==0.26.0
+tensorboardX==2.6.2.2
+pyserial==3.5
+onnx==1.18.0
+onnxruntime==1.22.1
+tqdm==4.70.2
+PyYAML==6.0.5
+click
+huggingface_hub
+imageio
+seaborn

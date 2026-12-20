@@ -1,0 +1,972 @@
+[
+  {
+    "path": ".gitattributes",
+    "bytes": 14,
+    "sha256": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9"
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 308,
+    "sha256": "fa04d99fcab145547f01458e081e08807f3909f324d7e8afe96cdfe259ad7876"
+  },
+  {
+    "path": "board-ssh/bench-compose-opencl.py",
+    "bytes": 4706,
+    "sha256": "1a17f88ab7e9e8eed320a0221db5b3b9565b5d1217d90a70f6e31c7d6034db9e"
+  },
+  {
+    "path": "board-ssh/bench-event-blobs.py",
+    "bytes": 1093,
+    "sha256": "f19a61091c7986b3fc81cafd5ed0627db1fa3d9e54375cdb0aad7f305cf24530"
+  },
+  {
+    "path": "board-ssh/bench-fusion-replay.py",
+    "bytes": 4030,
+    "sha256": "1e7a1027f36a96082c35b346c34b251985ff5816a2392e381f24589e4ad5fcc2"
+  },
+  {
+    "path": "board-ssh/bench-onboard-models.py",
+    "bytes": 2318,
+    "sha256": "00dd24d4ccf5773a07f731d393dced5cf789ff2892085d43fe42dda477dd636d"
+  },
+  {
+    "path": "board-ssh/bench-retinaface-gpu.py",
+    "bytes": 11102,
+    "sha256": "13dcfdcc64ba593bdc9344157e637177783d4d4933a4de3be03a9c09fa6a0e47"
+  },
+  {
+    "path": "board-ssh/bench-star-conv.py",
+    "bytes": 7720,
+    "sha256": "32f4ccbcbc8e5c484b0c274a9c804abf16523b53b413eb5f5b6525d02e233df7"
+  },
+  {
+    "path": "board-ssh/bench-star-mnn.cpp",
+    "bytes": 10035,
+    "sha256": "d96dbda433bbdf1bc561ea45053ba4db38a05dc6b02e3ad689e1e7b3eb33b4a6"
+  },
+  {
+    "path": "board-ssh/bench-star-onnx.py",
+    "bytes": 1951,
+    "sha256": "16234dc808d44a3de063919f68019b5473b492f4f2d6d53cde00f796789fbc53"
+  },
+  {
+    "path": "board-ssh/benchmark-raw-roi.py",
+    "bytes": 5093,
+    "sha256": "91df6eb1e44ebbf6c9328d039337903420ea83957dcbd4edaad99d88b1ad973f"
+  },
+  {
+    "path": "board-ssh/board-recovery.py",
+    "bytes": 3664,
+    "sha256": "1864d271867c6283c05c0d1eb2a3845183da87921ddc338885eccbcb6a7d338a"
+  },
+  {
+    "path": "board-ssh/build-dvs-fast.sh",
+    "bytes": 426,
+    "sha256": "e113409436e144b4b104b1413490a4fcb441e341b0c5ce68645356be3d03f0b9"
+  },
+  {
+    "path": "board-ssh/build-fusion.py",
+    "bytes": 2086,
+    "sha256": "aa996fa0530d832d0fd7ccf03cad14c6aaf4f789ac37502318be797f16750e31"
+  },
+  {
+    "path": "board-ssh/build-jpeg.py",
+    "bytes": 565,
+    "sha256": "874244213b75a07385d506ea4fa53797d656326bea58e03104a5e82a01b481d1"
+  },
+  {
+    "path": "board-ssh/build-mnn-gles.sh",
+    "bytes": 7981,
+    "sha256": "c0c7b77ac4a3bcd7c8a56cd6961b91b60d975cc22daafc5bfe45e52ec3cf89a2"
+  },
+  {
+    "path": "board-ssh/build-mnn-opencl.sh",
+    "bytes": 786,
+    "sha256": "7eaa0bd71bbba4452b560049d42bea81be8cc4d61e06e4c9c7b558876647c7f2"
+  },
+  {
+    "path": "board-ssh/build-native.sh",
+    "bytes": 578,
+    "sha256": "8a81aae22f18403112d13253b58fb53b89f4e70489420f3919516e938dfa67d5"
+  },
+  {
+    "path": "board-ssh/build-onboard-mnn.sh",
+    "bytes": 783,
+    "sha256": "c9ed8af4a7dfc0559e129136669663f49142fbfdd30b35ab94de86b17ed1993c"
+  },
+  {
+    "path": "board-ssh/build-resize-xrgb.sh",
+    "bytes": 428,
+    "sha256": "e8619f04f3a1404bec4ddd77cd063756193b361fe7ec8f7e5bbb43b376c2c47b"
+  },
+  {
+    "path": "board-ssh/calibrate-fusion.py",
+    "bytes": 10712,
+    "sha256": "6c2d8012e4716495d60d66ea106d6ca6406893cc1c612f8a5a987e44dcdbbed3"
+  },
+  {
+    "path": "board-ssh/Capture-PriorityPhase.ps1",
+    "bytes": 1432,
+    "sha256": "9eba7f15c674cad8f4b2ed986466f8af5474e4b7538cdc6f8b26e6652bbbed05"
+  },
+  {
+    "path": "board-ssh/check-dvs-activity.py",
+    "bytes": 717,
+    "sha256": "e19b2f1d92256cb34cde2d4a7d5f17579a2effa3e5c44b5356f68aecb657515d"
+  },
+  {
+    "path": "board-ssh/check-dvs-fast.py",
+    "bytes": 4237,
+    "sha256": "7603a8847e2e14b040604f3660930eef4133cbd8c0e50bbb51da3f998703b8fe"
+  },
+  {
+    "path": "board-ssh/check-dvs-priority.py",
+    "bytes": 3032,
+    "sha256": "a203fa3a9704a4d4ad37f2f68d858e878d31bbcf4241917e2194d096282ba981"
+  },
+  {
+    "path": "board-ssh/check-event-blobs.py",
+    "bytes": 2507,
+    "sha256": "ac3afa4055e8c0c682b527aced6669ecb23b0bd0e876fbdb4f0b142aba11ddb1"
+  },
+  {
+    "path": "board-ssh/check-event-fusion.py",
+    "bytes": 10019,
+    "sha256": "58aa3dbb5ce118dd8f77509d87d67e0ce4571ab06a9923863d8b950c478dc02c"
+  },
+  {
+    "path": "board-ssh/check-evidence-arm.py",
+    "bytes": 3317,
+    "sha256": "8f0f61190447a0a8f17a973d88713dd31924a2856e41fbc0e7d41f55ff93c739"
+  },
+  {
+    "path": "board-ssh/check-evidence-capture.py",
+    "bytes": 6673,
+    "sha256": "fc6ebfe439d91926202d8906db4fc95cf91566e006ba310ba061fe8d64884834"
+  },
+  {
+    "path": "board-ssh/check-fine-motion.py",
+    "bytes": 1493,
+    "sha256": "6c367c8e799bf7c3ae5b56a89028d1363a4be349b65b4afc387b8de1f6cab1ce"
+  },
+  {
+    "path": "board-ssh/check-fusion-pipe.py",
+    "bytes": 4125,
+    "sha256": "15dfd8c712ea4cb893a273732e30c8970fd07b76538b1094e4d296f4ee76897c"
+  },
+  {
+    "path": "board-ssh/check-fusion-process-pipeline.py",
+    "bytes": 3646,
+    "sha256": "59a0fe19ae8310eabdfa527620d9115abec2e95602bd491f83db91ee9da5c4b2"
+  },
+  {
+    "path": "board-ssh/check-fusion-process.py",
+    "bytes": 3453,
+    "sha256": "fb0183780d2769e2bb3bfa31818c505c9afc9f590197aea7e724a9e2cc91a014"
+  },
+  {
+    "path": "board-ssh/check-fusion-worker.py",
+    "bytes": 2384,
+    "sha256": "3cf7a937b94c89592362a3eacb05b39d45aad403fe2f3a383b3f1dc6c40deada"
+  },
+  {
+    "path": "board-ssh/check-hdmi-codec-arm.py",
+    "bytes": 1908,
+    "sha256": "c46bc8f349b1dea4a55eb23b996f6bc0e92de6d806e781881d106ef9869f098c"
+  },
+  {
+    "path": "board-ssh/check-hdmi-layout.py",
+    "bytes": 5996,
+    "sha256": "479cd5b2b32d53214d06cae16e2445cebd50f18d9f3e829633838ec55fb586d7"
+  },
+  {
+    "path": "board-ssh/check-hdmi-video.py",
+    "bytes": 3405,
+    "sha256": "6e74215f292e0762c457e1291e24d552bc7556ab06f114d02f828f569a41f7ea"
+  },
+  {
+    "path": "board-ssh/check-jpeg-arm.py",
+    "bytes": 953,
+    "sha256": "b646e8426fc0d216b0a70b38a802ac4b72151d1eb2cd4f72bb8671dcc93ae46b"
+  },
+  {
+    "path": "board-ssh/check-landmark-overlay.py",
+    "bytes": 3570,
+    "sha256": "41f03d13f824e22bb781ae0ed4941103a75908a25071a9e3a15ac0aac8363471"
+  },
+  {
+    "path": "board-ssh/check-motion-text.py",
+    "bytes": 1143,
+    "sha256": "e2e1f49815d1e529a0c5f6f0265d71619b99b85440d1b92a2ab611f667560510"
+  },
+  {
+    "path": "board-ssh/check-native-render.py",
+    "bytes": 3297,
+    "sha256": "2d3922299b50e1af595b9a9528004f9e490644a9ec7f7b5edf275fa404891fa5"
+  },
+  {
+    "path": "board-ssh/check-ov1080.py",
+    "bytes": 2912,
+    "sha256": "d2a126bd68708e77b8c45c891512acfcfa6acfc01815bcd67958ec2d38cdca31"
+  },
+  {
+    "path": "board-ssh/check-overlay-public.py",
+    "bytes": 1525,
+    "sha256": "d04e8b4b9ff67c42a23655b88188b573be31dba05f196d4ba18d2ad78f8ead75"
+  },
+  {
+    "path": "board-ssh/check-preview-encoder.py",
+    "bytes": 1534,
+    "sha256": "0e8114d8c7049a1b0f81cfff3b72040669bb70bbb8617fe1c925b64e60a78bde"
+  },
+  {
+    "path": "board-ssh/check-preview-rate.py",
+    "bytes": 3739,
+    "sha256": "1b06370155b1cf910ac6462aba3b1f7218922ada49678361e9c7efad5732d451"
+  },
+  {
+    "path": "board-ssh/check-rgb-process.py",
+    "bytes": 1743,
+    "sha256": "c8e63123407919eb65dfac40a602b7cb4ccd85c32384f509da03791c279e72c8"
+  },
+  {
+    "path": "board-ssh/check-stereo-event.py",
+    "bytes": 8206,
+    "sha256": "1e4fb008f6f0fd6ab2304bb613b3d87f66da1cf66cae610b966b1db92ec8b0c0"
+  },
+  {
+    "path": "board-ssh/Collect-RenderBenchmark.ps1",
+    "bytes": 748,
+    "sha256": "96221ed3e288f15aaf3a6799d6e5ad7db4b26633d82c3a29cd5e41ad41b6f1b0"
+  },
+  {
+    "path": "board-ssh/compare-mnn-layers.py",
+    "bytes": 934,
+    "sha256": "2f2010f3f34b065d6f03d7fb2872445858c06c3c914e3358022240472a637c0d"
+  },
+  {
+    "path": "board-ssh/dual-hdmi.py",
+    "bytes": 193818,
+    "sha256": "02199f49c51add5ee5520a2be8bebb5f7ce9aac8d88ec76743b11467ab159522"
+  },
+  {
+    "path": "board-ssh/dvs-fast.c",
+    "bytes": 2339,
+    "sha256": "0ae37b2479c51d67a82de217c0e932957e3084b475e0b57715901cb6805a7e97"
+  },
+  {
+    "path": "board-ssh/dvs-fast.py",
+    "bytes": 2429,
+    "sha256": "f88bc349c382f0791de318ec317aa00d25fbca22f9ffe133b00d44c8641b0c7a"
+  },
+  {
+    "path": "board-ssh/dvs-parallel.py",
+    "bytes": 6035,
+    "sha256": "43abea5508b35ce2e58c043a36e1d81d33042f67f6f6153dba76de9697535643"
+  },
+  {
+    "path": "board-ssh/dvs_activity.py",
+    "bytes": 5185,
+    "sha256": "39f29f0f5053af5bc85e96c99e7460ea6fd163f8cc787c982277986c1ca5683b"
+  },
+  {
+    "path": "board-ssh/encode-hdmi-video.py",
+    "bytes": 3508,
+    "sha256": "d13876ad27a55a2c4db8fc5fdb09588e596dddbe4bc8aa0c36bb7452a510c34e"
+  },
+  {
+    "path": "board-ssh/event-blobs.py",
+    "bytes": 7826,
+    "sha256": "4ac66fe0d13e63b2c58020e760ed6085a9709ac131b60e0d487d5cfaba10d762"
+  },
+  {
+    "path": "board-ssh/face-com5.sh",
+    "bytes": 1431,
+    "sha256": "60e716d07ca70acb6896b07c699125919586b942b47d03a6874ce7a07e60e57e"
+  },
+  {
+    "path": "board-ssh/fit-seated-20261219.py",
+    "bytes": 5403,
+    "sha256": "1bc64b436251cf58919cced7141312fa99cdb27253a5bcd186be163574068e45"
+  },
+  {
+    "path": "board-ssh/fusion-pipe.py",
+    "bytes": 5207,
+    "sha256": "4303779152906418461530cac5df7e3408bce5f9f956841fb76ec143a9184245"
+  },
+  {
+    "path": "board-ssh/fusion-process.py",
+    "bytes": 15937,
+    "sha256": "5bbfcb74e310f6d87e06913c651b288c2d013847d489030378a1886c70769108"
+  },
+  {
+    "path": "board-ssh/fusion-runtime.py",
+    "bytes": 24054,
+    "sha256": "d05ae642e81c1e79d54f271dd7dad61e19a72cce856140753cea983a351433dc"
+  },
+  {
+    "path": "board-ssh/fusion-worker.py",
+    "bytes": 6501,
+    "sha256": "d1bb6c8ed1d95b2b60c055bf6cd76c9dad41ea22e340d763cd1e913df9e43008"
+  },
+  {
+    "path": "board-ssh/Get-EvidenceCapture.ps1",
+    "bytes": 5351,
+    "sha256": "d725f5f3850d3025396160bac7de2246252b1bf8e1d72f7c55186c7c906b7b21"
+  },
+  {
+    "path": "board-ssh/Get-FusionSnapshot.ps1",
+    "bytes": 3628,
+    "sha256": "d33dc7aff1cc61e67f955a4acf0f3fbe1bc6bce85d4ea794eb8a10308feb82b7"
+  },
+  {
+    "path": "board-ssh/GLScaleE850.cpp",
+    "bytes": 3781,
+    "sha256": "21b9cb57355815306ffcbe8d91204f74d6e1db9b29930efebbdf9ad41f6d5edd"
+  },
+  {
+    "path": "board-ssh/hdmi-layout.py",
+    "bytes": 36550,
+    "sha256": "136093eecd7595e61d8c3472207d1d6dd8436f3f40e70797a0710fa4a6d26237"
+  },
+  {
+    "path": "board-ssh/hdmi-ready.py",
+    "bytes": 1427,
+    "sha256": "dae644ac2f72641a37bb95ca39e696c245b3601cac3dc1df43c83516dbb7e6d2"
+  },
+  {
+    "path": "board-ssh/hdmi-video.py",
+    "bytes": 6757,
+    "sha256": "be8317444fce69be855af9fb0e65e46af2a2400dff4c02e16c0021f77ea2cfdc"
+  },
+  {
+    "path": "board-ssh/inject-recorded-rgb.py",
+    "bytes": 2330,
+    "sha256": "4aa8389727fd3253470dd57c12b6c899de3bdc3de9ae188d57d0338504774d8b"
+  },
+  {
+    "path": "board-ssh/inspect-ov1080.py",
+    "bytes": 743,
+    "sha256": "a766b98a3a0929b1fff31546369a916f86557fc7ffcd178ac14d623e133aa160"
+  },
+  {
+    "path": "board-ssh/Invoke-Com5.ps1",
+    "bytes": 1171,
+    "sha256": "fef703240cec6139d4fa6c864cdbb7b4f217856705ecd76f66369641ae4294bd"
+  },
+  {
+    "path": "board-ssh/jpeg-codec.py",
+    "bytes": 3077,
+    "sha256": "fe015718fa8969790975a43e7972a0dc3d7bd43a3080b3a89582b3f86a2e8f46"
+  },
+  {
+    "path": "board-ssh/load-roi-driver.sh",
+    "bytes": 1380,
+    "sha256": "0caf2c709ec1fd4a58b0cef7274d7e117c07f842d6902c85995eaff76d89ca88"
+  },
+  {
+    "path": "board-ssh/mnn-bridge.cpp",
+    "bytes": 3437,
+    "sha256": "61a5d237c44a13ffc2e9e02b0db962f20fa7fd4d05df4817b0d45d43d019c586"
+  },
+  {
+    "path": "board-ssh/onboard-gpu.py",
+    "bytes": 4052,
+    "sha256": "e69e440e78953a860c941f7edfe9dfc55fe3fd5beb84c4a285d71ccdc65975cd"
+  },
+  {
+    "path": "board-ssh/onboard-models.py",
+    "bytes": 6493,
+    "sha256": "dac25b3da728e8ff63e5091207c59a8858e334f516a423b9aa4af07bc990cadc"
+  },
+  {
+    "path": "board-ssh/ov-onboard.py",
+    "bytes": 2999,
+    "sha256": "59d2768aabfd5fffed2a3054ee876a8520d2c22fb200b858638d9c6dc0f176d0"
+  },
+  {
+    "path": "board-ssh/ov-replay.py",
+    "bytes": 1112,
+    "sha256": "f755ffcc548b48f1a7867c41ed36afe8709bf1681f8597e55d87020ce204fccb"
+  },
+  {
+    "path": "board-ssh/ov-roi-control.py",
+    "bytes": 6048,
+    "sha256": "acb00495c65ec3b32d5fc6817e4fd612a1ac78c77ffc81c98d713571f49404b0"
+  },
+  {
+    "path": "board-ssh/ov-roi.json",
+    "bytes": 233,
+    "sha256": "69d5d9ff0b1c83249741849ae0a19e832846169be121764729851662128a97c9"
+  },
+  {
+    "path": "board-ssh/ov-stream.py",
+    "bytes": 12730,
+    "sha256": "3ee6830c4a8627866e1c7f3236fa5756a753b2d00b4d5ddee2c09c8a29cef76c"
+  },
+  {
+    "path": "board-ssh/package-mnn-gles.sh",
+    "bytes": 1001,
+    "sha256": "484a1fd6d1087e179eb2d2b4b7876e87573ba486da210b36b28c1b3493847d2f"
+  },
+  {
+    "path": "board-ssh/prepare-libmali-probe.py",
+    "bytes": 1707,
+    "sha256": "8082db2a9617918d145a626c974888209d4176df19bbd3f7ca38d70f2a4adaed"
+  },
+  {
+    "path": "board-ssh/prepare-mnn-build.py",
+    "bytes": 3299,
+    "sha256": "b832f973e659788bf5223193807c716aee18d65d45ff77fae210b289f9651270"
+  },
+  {
+    "path": "board-ssh/preview-ov-crop.py",
+    "bytes": 2262,
+    "sha256": "49a284a5fdd6c2a20575a19f0a988cc132050b59adf9d98e64d25b51569aa471"
+  },
+  {
+    "path": "board-ssh/probe-dvs-record.py",
+    "bytes": 996,
+    "sha256": "1cca784242a4a832bdba1a6c7148a46d2e180936d5501c0ba3962367987a9f56"
+  },
+  {
+    "path": "board-ssh/probe-opencl.py",
+    "bytes": 2283,
+    "sha256": "706b046f34ed216b9d8b8d58aa9d30b7d86747decfff453e125a2943925de596"
+  },
+  {
+    "path": "board-ssh/probe-ov1080.py",
+    "bytes": 1056,
+    "sha256": "e87cefe7f206e99462f5c791692bdf1e1d299dfd8e1f5a096c6d4a77cec9ca76"
+  },
+  {
+    "path": "board-ssh/probe-vulkan.py",
+    "bytes": 2382,
+    "sha256": "0590faa0707f3656f5bd91ebe9ec018dc39408295bd33575deee218ee45041c0"
+  },
+  {
+    "path": "board-ssh/python-onboard.sh",
+    "bytes": 379,
+    "sha256": "762cf2af180de01cc2722abcd8ca188c51734e094b48c2f734d23c36d477cf15"
+  },
+  {
+    "path": "board-ssh/recover-com5.ps1",
+    "bytes": 6391,
+    "sha256": "c7021f33283505e906badb214aefc2abf6b4e95205aecd3f3086e0c3627b9ca7"
+  },
+  {
+    "path": "board-ssh/Request-EvidenceCapture.ps1",
+    "bytes": 1744,
+    "sha256": "ea056f5fd25022ab570a1db9a5353ccb8376ea9d27bcb4a9df83b775c6b6ccf2"
+  },
+  {
+    "path": "board-ssh/resize-xrgb.c",
+    "bytes": 924,
+    "sha256": "1b12ce668cff62532706c765d676e1a66f41d2849b6c7d9b0cc04dc5d0399b6b"
+  },
+  {
+    "path": "board-ssh/rgb-process.py",
+    "bytes": 5177,
+    "sha256": "6b3177a6df762c91fc7a1ec4df8f163bdd9c8b64cca3e810e1b31f4a10c9869d"
+  },
+  {
+    "path": "board-ssh/run-star-mnn.sh",
+    "bytes": 674,
+    "sha256": "af7e1a78dac0ee6c99883dc8e5f89831a9adb1ef27c3de08674f61fbe1d0b6d4"
+  },
+  {
+    "path": "board-ssh/run-star-opencl.sh",
+    "bytes": 1010,
+    "sha256": "75b2be2172bc54478e9ed71f62d52d57e49c1bbf55851131ba4ed20c67e83339"
+  },
+  {
+    "path": "board-ssh/Save-CurrentGesture.ps1",
+    "bytes": 1218,
+    "sha256": "28327b171864d8ee17dfe65bfd0a039fce7080353eba84afa094ee17461b2e27"
+  },
+  {
+    "path": "board-ssh/Send-StarArtifact.ps1",
+    "bytes": 3983,
+    "sha256": "b081142bee1c859aabf1f619d1e4de18fae3f730f20618b8f6817c594db99629"
+  },
+  {
+    "path": "board-ssh/show-calibration-window.py",
+    "bytes": 896,
+    "sha256": "12637aa2ee69cfc9965cb0f7bdc033224fbf13ae14dc0745dddadb1fd5158295"
+  },
+  {
+    "path": "board-ssh/Start-AuthenticatedDemo.ps1",
+    "bytes": 2237,
+    "sha256": "6b19d1367c14fb31944ccd5f930b5093b0d5e7191417db648ffdc72584573d95"
+  },
+  {
+    "path": "board-ssh/start-dual-hdmi.sh",
+    "bytes": 12709,
+    "sha256": "7a6a24059d19dd000145eed357a15041079bc0e71606c5d89219418a9091da76"
+  },
+  {
+    "path": "board-ssh/start-final-pc.sh",
+    "bytes": 145,
+    "sha256": "2fe008672478cde5021cd575cf074e2669809742a4f8373d79799c2915eccd27"
+  },
+  {
+    "path": "board-ssh/Start-FusionCalibration.ps1",
+    "bytes": 2933,
+    "sha256": "e0ae87fa17da67306de3389b5364edaaa4151efd6698f1bb19d4d93f398f762c"
+  },
+  {
+    "path": "board-ssh/stereo-event.py",
+    "bytes": 26899,
+    "sha256": "9779baeb70aee5b7bce04d4aaa402f66f4a97be1d554a6eaac08d114c9089b38"
+  },
+  {
+    "path": "board-ssh/test-dvs.sh",
+    "bytes": 3595,
+    "sha256": "efbf5a1ca979e8eca1c647ca66a2bf0f858628c3f266067843f246d080db67e5"
+  },
+  {
+    "path": "board-ssh/Validate-LiveDemo.ps1",
+    "bytes": 1606,
+    "sha256": "864e26b47f1765bc9ca5fb8557fca3bae25c56d814d0af27b7c309108e670268"
+  },
+  {
+    "path": "calibration/analyze-confirmed-demo.py",
+    "bytes": 4927,
+    "sha256": "1e012f7fc5837756e575aeda5c32b77623382c090dc4f001b88a519a279289d0"
+  },
+  {
+    "path": "calibration/analyze-face-window.py",
+    "bytes": 2859,
+    "sha256": "a1ff9de4214c41f53e9b0e1e4e720c4b439cd9bc88e0c597a423341dc7125a43"
+  },
+  {
+    "path": "calibration/analyze-roi-uncertainty.py",
+    "bytes": 3080,
+    "sha256": "7eb58a3b0d3467db2458d7c047b6b6e6843721a1ca9775605cf9864bd0695b28"
+  },
+  {
+    "path": "calibration/ASYNC-DVS-20261220.md",
+    "bytes": 7571,
+    "sha256": "7e51e4285568c71915233fe1cb42c5b35117e1396bacbe4d30c3b41c7438cad7"
+  },
+  {
+    "path": "calibration/Capture-Pairs.ps1",
+    "bytes": 2048,
+    "sha256": "a15bbed26d8fdaa772d827b700f1479c71c89c89ca98220c9e4ec4291f92f56d"
+  },
+  {
+    "path": "calibration/check-solve.py",
+    "bytes": 2312,
+    "sha256": "1d6502cfa430ecfd4c6b2537fb439259bbdf97bc6b962c96376264757c144335"
+  },
+  {
+    "path": "calibration/diagnose-confirmed-registration.py",
+    "bytes": 1643,
+    "sha256": "375bde950e5fb561d6644a6ceadb04998971b4de46b8899f82ebda3761fc0e4e"
+  },
+  {
+    "path": "calibration/DVS-PRIORITY-LATENCY.md",
+    "bytes": 5786,
+    "sha256": "fca6201ff645fd9a20f8eeec55554474d31e96a25fb9e54f0452a939efc75b51"
+  },
+  {
+    "path": "calibration/dvs-priority-results.json",
+    "bytes": 3838,
+    "sha256": "4e2ac488c2fbb9bcc27e43da68066ba8615e2363a5b293a35ae84f082089c14c"
+  },
+  {
+    "path": "calibration/evaluate-dvs-pilot.py",
+    "bytes": 3253,
+    "sha256": "cecdd521911a4d85123d98b7333429ac884778729f1b0cfeb32e1fe835ac6bb6"
+  },
+  {
+    "path": "calibration/evaluate-dvs-robustness.py",
+    "bytes": 3476,
+    "sha256": "4c9bbd14bd7f4088e52e935ea093db1edcc2ff68695a5df00b6114ade7661ed1"
+  },
+  {
+    "path": "calibration/inspect-evidence.py",
+    "bytes": 5180,
+    "sha256": "bf8eb3899720ad8a75542ad19b5f0d78c7db88d437c61d3cf2e2a926d5a56109"
+  },
+  {
+    "path": "calibration/inspect-pair.py",
+    "bytes": 1319,
+    "sha256": "40d46a866bf0355fb2d474e7c19dba443f13273058c5aabf45b04e53bb638dd6"
+  },
+  {
+    "path": "calibration/inspect-raw-events.py",
+    "bytes": 2516,
+    "sha256": "ea0d3a6e555a70af29ea6ab597fea2c71c0b84a9e47e36c1eb3dd19bf4521254"
+  },
+  {
+    "path": "calibration/latency-bench-results.json",
+    "bytes": 2814,
+    "sha256": "4f79f99e4c0d913c1b0535181ca5813df2f82fc5a99033e036ed9ebc8d179166"
+  },
+  {
+    "path": "calibration/make-flash-gif.py",
+    "bytes": 996,
+    "sha256": "178b982ff03a7b5e31d103aec0d3333c0346e127a88d8cac20a040b339ae54bd"
+  },
+  {
+    "path": "calibration/make-flash-mp4.py",
+    "bytes": 1854,
+    "sha256": "3498bf36a7515f2045d597682ecd1fdd78f49011610d00ad5c0cb00c42883778"
+  },
+  {
+    "path": "calibration/make-target.py",
+    "bytes": 1231,
+    "sha256": "6cf6ba37638486d7d6c82a3d07c8d71fdbb2dea0ae3e8371685a1e9ec1b1c6c0"
+  },
+  {
+    "path": "calibration/onboard-comparison.json",
+    "bytes": 1123,
+    "sha256": "6cb166c6997b96ebf9acf05a879f8ac42f3c777ce273eb103ad8b54e66e2909e"
+  },
+  {
+    "path": "calibration/ONBOARD-DEPLOYMENT.md",
+    "bytes": 7295,
+    "sha256": "e0f0c33a012670d333d018884f72456893b9b17f083c7125b0c36d9c4f825787"
+  },
+  {
+    "path": "calibration/plot-face-events.py",
+    "bytes": 1837,
+    "sha256": "6e29716db997fdb7d339538f7a33193fdc1cb7132aec44a48421d57251ca81d4"
+  },
+  {
+    "path": "calibration/README.md",
+    "bytes": 6310,
+    "sha256": "0253383cb2d63fbbd5deea143f7b33a01cea258934c04b253084768a428fbcf1"
+  },
+  {
+    "path": "calibration/recover-guided.py",
+    "bytes": 5427,
+    "sha256": "0b8e09fef91d992322bada55f1c2de3b9804f48d0bda86af8a6f9a9b147ee524"
+  },
+  {
+    "path": "calibration/refine-confirmed-alignment.py",
+    "bytes": 2958,
+    "sha256": "5e3690060ca1ccde5d7256b4edcd4138a06a2fabb3de3aa3a664f85134cd4f41"
+  },
+  {
+    "path": "calibration/render-bench-results.json",
+    "bytes": 6161,
+    "sha256": "fa2761604ff4993a6cb813705ff39c383eb4ec83681252ace24b20d5ddaeb462"
+  },
+  {
+    "path": "calibration/render-face-projection.py",
+    "bytes": 1607,
+    "sha256": "a4e6fb82d51d2ce218f2ec08e9b7584233eb876a91bb081ce93b9a4faa1ad40c"
+  },
+  {
+    "path": "calibration/replay-dvs-activity.py",
+    "bytes": 4131,
+    "sha256": "2269d15e1cfa0cb3caecfbbac861f68d53846d79b1f48ed3f1b6e8ec29c4c893"
+  },
+  {
+    "path": "calibration/RGB-HDMI-OPTIMIZATION.md",
+    "bytes": 6199,
+    "sha256": "581b3da9c6afb69aa6f46a6685c2f74b9eb044530ecc436bb508f9db4c07f67b"
+  },
+  {
+    "path": "calibration/solve.py",
+    "bytes": 11527,
+    "sha256": "61ea0c42380b8fc77fb402508fec4703b99ea63061e7fa7835e6a99b616d6564"
+  },
+  {
+    "path": "calibration/stereo-tablet-20261219/stereo-candidate.json",
+    "bytes": 6762,
+    "sha256": "8b500ab5a4f3214d78b0f99e2de3fbb8c1ae67e353bd2b59af752304b62c6199"
+  },
+  {
+    "path": "calibration/summarize-dvs-priority.py",
+    "bytes": 2080,
+    "sha256": "76fdb23eff9907a09157e8047b5dfa1ebaee21aba958a57d37e7a784334a1476"
+  },
+  {
+    "path": "calibration/summarize-latency-bench.py",
+    "bytes": 2159,
+    "sha256": "06b3bac5e15558dbd159b71a9f676ca27cf654e18fccad3bf2521f24014de020"
+  },
+  {
+    "path": "calibration/summarize-onboard.py",
+    "bytes": 2347,
+    "sha256": "1765f7e3f12cac1c1992493f4e9e31b4b1941c7f8ce1dac9cefd94fca5e1b8bb"
+  },
+  {
+    "path": "calibration/summarize-render-bench.py",
+    "bytes": 2072,
+    "sha256": "9afce9e12bb6b4b3ff711b99f7d3f7a35a229f27cc7dd6f6999af88b9976d8c5"
+  },
+  {
+    "path": "calibration/target-a4.svg",
+    "bytes": 2826,
+    "sha256": "496c1594f717b9c40eab0f74094551f4cd3f01bb71457e48d3365e5abdbd903a"
+  },
+  {
+    "path": "calibration/target-flash.html",
+    "bytes": 2184,
+    "sha256": "c0676248f0ae84978d60ec07c5eda91e326f03678b7134eda8a155e243a43137"
+  },
+  {
+    "path": "calibration/verify-small-motion.py",
+    "bytes": 2921,
+    "sha256": "756cad208df5e2c2d81121bf828a3e1e21a76bca7e3abd84340eb76181f0800f"
+  },
+  {
+    "path": "checks-requiring-private-data.txt",
+    "bytes": 319,
+    "sha256": "b00222132674a6d14de75912d567126488594c1153e6134b2b346fbd1f4bdbec"
+  },
+  {
+    "path": "DEPENDENCIES.md",
+    "bytes": 2824,
+    "sha256": "45af14e001f939ca5e1b93b769a68030a1d955a8d7c61d5b9a68f4bfa7f9def0"
+  },
+  {
+    "path": "environment-observed.json",
+    "bytes": 3431,
+    "sha256": "4a8af9f3c29d66a5afa236fc85606a4f4fe82f99610333b3ad1e4750a62bbbed"
+  },
+  {
+    "path": "FINAL-RESULT.md",
+    "bytes": 3316,
+    "sha256": "77f0fb2da5f097fa7c1b4cefc06e99807aa93799a64f2de39882db544efec85e"
+  },
+  {
+    "path": "gpu-runtime/GPU-cause-analysis.md",
+    "bytes": 11137,
+    "sha256": "0ab846619e36b2d44bd976e0ff935f9c6d71ee3bb7dc74bceab84aafc1993e2a"
+  },
+  {
+    "path": "gpu-runtime/gpu-cause-results.json",
+    "bytes": 3415,
+    "sha256": "cdded3c2bed49d703924b39d67ff486da0db77ced9cca5dea8c9ed22516ba189"
+  },
+  {
+    "path": "gpu-runtime/opencl-plugin/CMakeLists.txt",
+    "bytes": 1246,
+    "sha256": "f83c937c4f2d7f45f91a523bf1fffc34940a5b77a5a50a8bfa9e3bd2fad957fa"
+  },
+  {
+    "path": "gpu-runtime/README.md",
+    "bytes": 6563,
+    "sha256": "01d2becba22940cbd521c801b4090d3efc0efff9d1c6abf53e059e1d21f5ab18"
+  },
+  {
+    "path": "gpu-runtime/star-mnn-results.json",
+    "bytes": 1631,
+    "sha256": "4b346bc59ebb9dbf00abe6c11d2f2be69025239ee5800823ee152d506081b808"
+  },
+  {
+    "path": "model-manifest.json",
+    "bytes": 1307,
+    "sha256": "5bc78b846b31775f3ad010502615f6a33a69ecc9e6d118afa62eb0c05aacffe5"
+  },
+  {
+    "path": "native/check-decoder-abi.py",
+    "bytes": 609,
+    "sha256": "4699dba692dc3f6196125998eddfbbcd55d545c98890b8f323ab966feae36b8e"
+  },
+  {
+    "path": "native/decoder-abi.h",
+    "bytes": 625,
+    "sha256": "75ec1aa4407e947ef0592c98597083fc45b3e03a6431ae254231c109f739e0f8"
+  },
+  {
+    "path": "native/ov5647-cap.py",
+    "bytes": 17772,
+    "sha256": "d6db109452ea2a166108a3a06111950cbbcf4611de0b76167d3b98c1d32f4609"
+  },
+  {
+    "path": "native/python-arm64.sh",
+    "bytes": 330,
+    "sha256": "1365a7d8abb7405394f73f9c8d2e647ed4640b0a69e8594d1341d960bd555ab6"
+  },
+  {
+    "path": "native-verification.json",
+    "bytes": 574,
+    "sha256": "c5bfa4001806a5581371f55b9ba02adb20e8534901daed825d629c6813490120"
+  },
+  {
+    "path": "OpenFace-3.0/analyze_star_work.py",
+    "bytes": 1665,
+    "sha256": "883c4fcd6e59b3816a8e2ca48483ce642ac1431e69d58dd0c5d327448921de83"
+  },
+  {
+    "path": "OpenFace-3.0/benchmark_star.py",
+    "bytes": 4932,
+    "sha256": "eb11a442d0e0b655def2189bd9ab49cb448dadbdb3b6fdb5ff53a10bc4151692"
+  },
+  {
+    "path": "OpenFace-3.0/check-seat-selector.py",
+    "bytes": 2079,
+    "sha256": "84f01e4db9a59253aac92c69b997c97717758972fec0a0a78ff5473a9a0376e7"
+  },
+  {
+    "path": "OpenFace-3.0/check_event_landmarks.py",
+    "bytes": 1135,
+    "sha256": "591ca46219a4809393a62aed44cb055097b30b0ce80e0ae7f1e73791b4e57c87"
+  },
+  {
+    "path": "OpenFace-3.0/check_onboard_preprocess.py",
+    "bytes": 2430,
+    "sha256": "b25ad6381550bbad3ed9c845dda979d5bef82a17ce5095ac9a88d31047f3c785"
+  },
+  {
+    "path": "OpenFace-3.0/export_onboard.py",
+    "bytes": 1766,
+    "sha256": "70bf3fa8573a1adda0d560e63fbf9b580dcd4c0e1266fbf85c3b3f02ba60fa56"
+  },
+  {
+    "path": "OpenFace-3.0/live_com5.py",
+    "bytes": 18839,
+    "sha256": "13db8a3106bbf81f799ba59f468e587afc768373b71d97f459aa5f3717795abc"
+  },
+  {
+    "path": "OpenFace-3.0/reproduce_image.py",
+    "bytes": 7446,
+    "sha256": "0530ed14e45a860aca26e391df45ef8bd716f3af61e00a5064e6a27a9ada3988"
+  },
+  {
+    "path": "OpenFace-3.0/Run-OpenFace-Sample.ps1",
+    "bytes": 2364,
+    "sha256": "e136a5e4fe03341116213d460cb3493506b37a6b5245fc167577cf2a3de6af29"
+  },
+  {
+    "path": "prepare-openface-runtime.py",
+    "bytes": 1009,
+    "sha256": "9ca06225a6d09b0f400d86d64e6cdad7e20827d4b7877792ec83899c75a5225a"
+  },
+  {
+    "path": "PUBLICATION-NOTES.md",
+    "bytes": 2306,
+    "sha256": "d2f32452b4f99e62c0990ccccf861840e8d09a6df98119ea3c5ef5419af97f5e"
+  },
+  {
+    "path": "README.md",
+    "bytes": 4079,
+    "sha256": "cb3858760d6a998175089719f9cfe3e039b4da26ac688b1ca60fa75c256b6c24"
+  },
+  {
+    "path": "REPRODUCE.ko.md",
+    "bytes": 8576,
+    "sha256": "79629f6d9f40b9119a3b4c214ace4656be0d829207c27efbe3e490e4171e2d6d"
+  },
+  {
+    "path": "requirements-pc.txt",
+    "bytes": 360,
+    "sha256": "79354bb6e35ae91a7ae78b367f341b564d2f310e3da8769dedb1ac7bb4f98af5"
+  },
+  {
+    "path": "REVIEWER-GUIDE.ko.md",
+    "bytes": 4186,
+    "sha256": "9a6e9e84d11f3e5c5bee1a7675d514f1bf14c921a48fc6d2646aed766dcad6b7"
+  },
+  {
+    "path": "sensor-roi/abi-report.py",
+    "bytes": 1044,
+    "sha256": "c93b4ad4cd8d2c6144b7971849311816fd8114d493a02db4ed41d1886edf24cc"
+  },
+  {
+    "path": "sensor-roi/build-module.py",
+    "bytes": 2884,
+    "sha256": "3421b89d3932427c80a1137a43bebcdb8264e3c803bed09278ebfb2b61668bd0"
+  },
+  {
+    "path": "sensor-roi/check-close-wait.py",
+    "bytes": 1877,
+    "sha256": "857c4582b96cfeb915b41ef429ab584549cbf7cd7f0a3deefc631fef0d2b4b93"
+  },
+  {
+    "path": "sensor-roi/check-contract.c",
+    "bytes": 984,
+    "sha256": "65b3cd45fe061fd7220a4849ec24145055ed22496a6fbbbae4af169911960141"
+  },
+  {
+    "path": "sensor-roi/check-pipeline.py",
+    "bytes": 2287,
+    "sha256": "623fabe43e6b29427e57cfd0b103193e1f0c4e0e00a50727bc1799d8705bf1c1"
+  },
+  {
+    "path": "sensor-roi/current-roi.json",
+    "bytes": 233,
+    "sha256": "69d5d9ff0b1c83249741849ae0a19e832846169be121764729851662128a97c9"
+  },
+  {
+    "path": "sensor-roi/driver/is-cis-ov5647-setA.h",
+    "bytes": 8872,
+    "sha256": "1f485cb7608d6f46752f276293086d7d8b9b7945f34497874bdaf45f5ccc6745"
+  },
+  {
+    "path": "sensor-roi/driver/is-cis-ov5647.c",
+    "bytes": 12960,
+    "sha256": "866d4e37d39df87b53de6c5e88f85ccad0276da94914753a088cbc9dce293f9a"
+  },
+  {
+    "path": "sensor-roi/driver/is-cis-ov5647.h",
+    "bytes": 1147,
+    "sha256": "0189079317fd2835926fa8fc0f1f1bd715e4f4f24a21f383b9dd9fa6417884e4"
+  },
+  {
+    "path": "sensor-roi/driver/is-cis-ov5647.original.c",
+    "bytes": 11518,
+    "sha256": "bfaa0ad1b8abe2454415a0e7564f9d30c21231c50050683912e28da007e90753"
+  },
+  {
+    "path": "sensor-roi/driver/ov5647-roi-contract.h",
+    "bytes": 1110,
+    "sha256": "ba00f96fa5c3adcd70638d8c8a193818a261ea02412adb16d77d0cd7243a3a89"
+  },
+  {
+    "path": "sensor-roi/driver/ov5647-roi-control.inc",
+    "bytes": 8367,
+    "sha256": "3269a76826433c31b26d408fba7518699ae0eb60ed916689750b02fffb20c51d"
+  },
+  {
+    "path": "sensor-roi/driver-change.patch",
+    "bytes": 3257,
+    "sha256": "4b84d5a9f69ff4b1dab94173bd5ed45479d2519e53ae5e22a41e28d047d8f50c"
+  },
+  {
+    "path": "sensor-roi/load-roi-driver.sh",
+    "bytes": 1380,
+    "sha256": "0caf2c709ec1fd4a58b0cef7274d7e117c07f842d6902c85995eaff76d89ca88"
+  },
+  {
+    "path": "sensor-roi/ov-roi-control.py",
+    "bytes": 6048,
+    "sha256": "acb00495c65ec3b32d5fc6817e4fd612a1ac78c77ffc81c98d713571f49404b0"
+  },
+  {
+    "path": "sensor-roi/prepare-driver.py",
+    "bytes": 3595,
+    "sha256": "b0ec5ab7df84f087e2e49ce09c60d041f1be867f09683c4c47af555c69bb74b3"
+  },
+  {
+    "path": "sensor-roi/probe-sensor-roi.py",
+    "bytes": 2908,
+    "sha256": "4ba0e684479c78c3a87dfbacc24262b305ed5b80d0da659f96956b297d52e7e3"
+  },
+  {
+    "path": "sensor-roi/Set-SensorROI.ps1",
+    "bytes": 2470,
+    "sha256": "f37ff5fd25ff536862c3a9d7b82c97d72a041252e1601905c99a4cdfdf0c18ff"
+  },
+  {
+    "path": "THIRD-PARTY.md",
+    "bytes": 1807,
+    "sha256": "fda7347fdc841b6acf63d938b78dbae1c02c29bde318bba73bc498daf74d72a4"
+  },
+  {
+    "path": "verification.json",
+    "bytes": 4431,
+    "sha256": "e324b545a930f37d5015deed520ef7e8efac00b9c41fa8e49ba777410bf55386"
+  },
+  {
+    "path": "verify-source.py",
+    "bytes": 3170,
+    "sha256": "2b76686675c75a267ecdc84c61b2bf78fbb22118e8debfee1bf4e9720b6e9908"
+  }
+]

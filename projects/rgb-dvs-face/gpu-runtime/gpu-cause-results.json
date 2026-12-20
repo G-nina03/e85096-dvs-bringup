@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-18",
+  "input_nchw": [
+    1,
+    3,
+    256,
+    256
+  ],
+  "sample": "89.jpg fixed RetinaFace crop",
+  "landmarks": 98,
+  "accuracy_limit_crop_euclidean_px": 0.25,
+  "timing_excludes": [
+    "session_initialization",
+    "kernel_compilation",
+    "tuning",
+    "ssh"
+  ],
+  "cases": [
+    {
+      "precision": "FP32",
+      "runs": 5,
+      "median_ms": 1341.274,
+      "threads": 4,
+      "path": "CPU",
+      "max_error_px": 0.000393857
+    },
+    {
+      "runs": 5,
+      "median_ms": 3903.95,
+      "path": "GLES",
+      "precision": "FP32",
+      "max_error_px": 8.47E-05
+    },
+    {
+      "runs": 5,
+      "median_ms": 3573.865,
+      "path": "GLES",
+      "precision": "Normal",
+      "max_error_px": 0.046395314
+    },
+    {
+      "runs": 5,
+      "median_ms": 2953.963,
+      "path": "GLES_GPU_Scale",
+      "precision": "Normal",
+      "max_error_px": 0.036217527
+    },
+    {
+      "precision": "Normal",
+      "runs": 5,
+      "median_ms": 1353.752,
+      "tune": "Fast",
+      "path": "OpenCL_IMAGE",
+      "max_error_px": 0.101550457
+    },
+    {
+      "precision": "Normal",
+      "runs": 5,
+      "median_ms": 1263.964,
+      "tune": "Fast",
+      "path": "OpenCL_BUFFER",
+      "max_error_px": 0.178975459
+    },
+    {
+      "passed": false,
+      "path": "OpenCL_IMAGE",
+      "precision": "Low",
+      "max_error_px": 0.296485357
+    },
+    {
+      "precision": "Low",
+      "runs": 5,
+      "median_ms": 1069.636,
+      "tune": "Fast",
+      "path": "OpenCL_BUFFER",
+      "max_error_px": 0.172119956
+    },
+    {
+      "precision": "Low",
+      "runs": 5,
+      "median_ms": 1063.043,
+      "tune": "Wide",
+      "path": "OpenCL_BUFFER",
+      "max_error_px": 0.172119956
+    },
+    {
+      "precision": "FP32",
+      "runs": 5,
+      "median_ms": 2456.252,
+      "tune": "Fast",
+      "path": "OpenCL_BUFFER",
+      "max_error_px": 0.015656585
+    }
+  ],
+  "full_opencl_gpu_operators": 514,
+  "full_opencl_gpu_convolutions": 213,
+  "cpu_execution_commands_in_opencl_trace": 0,
+  "gpu_scale_cpu_gpu_copies_each_direction": {
+    "after": 18,
+    "before": 77
+  },
+  "independent_pytorch_convolution_mac": 17337155584,
+  "independent_pytorch_convolution_calls": 212,
+  "model_stacks": 4,
+  "driver": {
+    "vulkan_version": "1.3.231",
+    "opencl_context_verified": true,
+    "source": "https://dl.khadas.com/repos/vim3-5.15/pool/main/l/linux-gpu-mali-wayland/linux-gpu-mali-wayland_1.4-r44p0-202311_arm64.deb",
+    "vulkan_gpu_enumeration_verified": true,
+    "sha256": "538a958259968287aeeaf504f5953bb8371302e9cf4178e119e24269ba336461",
+    "system_installation": false
+  },
+  "runtime_archive_sha256": "38044e8eb3f8732380b4df627a4df031d587d4aad214f406dad23307a8d2ee1c",
+  "paper_reference": {
+    "reported_gflops": 4.2,
+    "cpu_only_ms_per_frame": 38,
+    "scope_matched_to_local_pipeline": false,
+    "url": "https://arxiv.org/html/2506.02891v1",
+    "table": "IV"
+  },
+  "live_pipeline": "Existing PC ONNX CPU path",
+  "runner_smoke_test": {
+    "command": "sh ~/.e850-star/run-star-opencl.sh buffer 2 fast",
+    "max_crop_error_px": 0.172119956,
+    "exit": 0,
+    "runs": 5,
+    "median_ms": 1072.69
+  },
+  "live_restored": {
+    "coordinate_update_median_seconds": 0.23,
+    "star_median_ms": 187,
+    "log": "logs/openface-after-opencl-20261218-150856.log",
+    "observed_samples": 110,
+    "reliable_landmarks_max": 98,
+    "reliable_landmarks_min": 97
+  }
+}

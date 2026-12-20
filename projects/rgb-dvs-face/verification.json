@@ -1,0 +1,56 @@
+{
+  "scope": "Offline source and synthetic checks; no devices, captures or new face data",
+  "python": "3.14.4",
+  "python_files_parsed": 114,
+  "checks": [
+    {
+      "check": "board-ssh/check-event-fusion.py",
+      "passed": true,
+      "output": "FUSION CALIBRATION REQUIRED; bins 0; 0 events; bursts 0; rates [0.0, 0.0, 0.0]; event age None ms\nFUSION calibration loaded: held-out errors [5.542492863046903e-06, 3.264570707061565e-05]\nPASS: area guards; valid-only baseline; ratios, held peak, telemetry and debounce; stale clock/face\nFUSION calibration rejected: calibration validation/orientation failed\nFUSION calibration snapshot: native 960x720 color + 0 events in 120 ms surface\nPASS: native color snapshot, RGB channel order, vertical flip, metadata, atomic request completion\nPASS: geometry/held-out rejection; 56-byte ABI; raw-count bin path; timestamp wrap; missing/wrong-orientation calibration; localized bursts/global suppression; drawing\n",
+      "errors": ""
+    },
+    {
+      "check": "board-ssh/check-event-blobs.py",
+      "passed": true,
+      "output": "PASS: global DVS discovery, continuous unlabeled tracking, OV naming/correction and broad-change guard\n",
+      "errors": ""
+    },
+    {
+      "check": "board-ssh/check-dvs-activity.py",
+      "passed": true,
+      "output": "PASS: DVS eye/mouth activity and invalid-geometry reset\n",
+      "errors": ""
+    },
+    {
+      "check": "board-ssh/check-fusion-worker.py",
+      "passed": true,
+      "output": "PASS: independent DVS progress while RGB blocks, fresh-anchor fusion, immutable view, clean shutdown\n",
+      "errors": ""
+    },
+    {
+      "check": "board-ssh/check-fusion-pipe.py",
+      "passed": true,
+      "output": "Fusion snapshot: sample.npz, 650009 bytes, SHA256 6b0cca4952f411c4617747d8aa2979a8b16105b5f0662329f29d3aedad9d48b1\nSnapshot SHA256 mismatch. Previous local pair retained.\nPASS HDMI, live DVS status, preview JPEG, chunk retry and SHA256 rejection\nPASS explicit HDMI recording request and status; no camera opened\n",
+      "errors": ""
+    },
+    {
+      "check": "board-ssh/check-hdmi-layout.py",
+      "passed": true,
+      "output": "Local full redraw 2.17 ms\nPASS: orientation, 4:3, alerts, raw preview isolation, pose guide, stale signals, stride\n",
+      "errors": ""
+    },
+    {
+      "check": "board-ssh/check-overlay-public.py",
+      "passed": true,
+      "output": "PASS: official WFLW 98-point / 93-edge graph and scaled contour continuity\n",
+      "errors": ""
+    },
+    {
+      "check": "calibration/check-solve.py",
+      "passed": true,
+      "output": "50, 3, 9, 0.5), 0.513)\npair-006.npz RGB True DVS True event mode ('time-surface', (150, 3, 9, 0.5), 0.528)\npair-007.npz RGB True DVS True event mode ('time-surface', (150, 3, 9, 0.5), 0.46)\npair-008.npz RGB True DVS True event mode ('time-surface', (150, 3, 9, 0.5), 0.444)\npair-009.npz RGB True DVS True event mode ('time-surface', (150, 3, 9, 0.5), 0.433)\npair-010.npz RGB True DVS True event mode ('time-surface', (100, 5, 9, 0.3), 0.484)\npair-011.npz RGB True DVS True event mode ('time-surface', (150, 3, 9, 0.5), 0.465)\npair-012.npz RGB True DVS True event mode ('time-surface', (150, 3, 9, 0.5), 0.472)\npair-013.npz RGB True DVS True event mode ('time-surface', (150, 3, 9, 0.5), 0.424)\npair-014.npz RGB True DVS True event mode ('time-surface', (150, 3, 9, 0.5), 0.443)\npair-015.npz RGB True DVS True event mode ('time-surface', (150, 3, 9, 0.5), 0.446)\npair-016.npz RGB True DVS True event mode ('time-surface', (150, 3, 9, 0.5), 0.494)\nStereo training RMS 0.40382168781133243 held-out [{'file': 'pair-004.npz', 'rms_px': 0.40138182044029236, 'p95_px': 0.5684871077537537, 'max_px': 0.7142947912216187, 'rgb_depth_mm': 602.9338882025961}, {'file': 'pair-008.npz', 'rms_px': 0.45286816358566284, 'p95_px': 0.6623584628105164, 'max_px': 0.7216439843177795, 'rgb_depth_mm': 664.0068856905833}, {'file': 'pair-012.npz', 'rms_px': 0.41221553087234497, 'p95_px': 0.5234098434448242, 'max_px': 0.6421688795089722, 'rgb_depth_mm': 585.7137924287679}, {'file': 'pair-016.npz', 'rms_px': 0.4275849163532257, 'p95_px': 0.6153822541236877, 'max_px': 0.6700514554977417, 'rgb_depth_mm': 654.5622567365336}] validation True candidate <SOURCE_ROOT>/calibration/check-stereo-6n05updj/stereo-candidate.json\nPASS synthetic multiple-depth stereo, held-out RMS <6px\n",
+      "errors": ""
+    }
+  ],
+  "manifest_checked": false
+}

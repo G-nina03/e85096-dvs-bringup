@@ -1,0 +1,115 @@
+--- original/is-cis-ov5647.c
++++ roi/is-cis-ov5647.c
+@@ -58,10 +58,12 @@
+ 	return is_sensor_read8(cis->client, reg, val);
+ }
+ 
++#include "ov5647-roi-control.inc"
++
+ static void ov5647_set_mode_data(cis_shared_data *d, u32 mode)
+ {
+-	d->cur_width = ov5647_modes[mode].width;
+-	d->cur_height = ov5647_modes[mode].height;
++	d->cur_width = (mode == OV5647_ROI_MODE && ov5647_roi.enabled) ? ov5647_roi.width : ov5647_modes[mode].width;
++	d->cur_height = (mode == OV5647_ROI_MODE && ov5647_roi.enabled) ? ov5647_roi.height : ov5647_modes[mode].height;
+ 	d->pclk = ov5647_modes[mode].pclk;
+ 	d->line_length_pck = ov5647_modes[mode].hts;
+ 	d->frame_length_lines = ov5647_modes[mode].vts;
+@@ -166,7 +168,7 @@
+ 		err("%s: exposure/test pattern setup failed (%d)\n", __func__, ret);
+ }
+ 
+-static int sensor_ov5647_cis_mode_change(struct v4l2_subdev *subdev, u32 mode)
++static int sensor_ov5647_cis_mode_change_unlocked(struct v4l2_subdev *subdev, u32 mode)
+ {
+ 	struct is_cis *cis;
+ 	u8 val;
+@@ -204,6 +206,12 @@
+ 	if (ret < 0)
+ 		return ret;
+ 
++	ov5647_roi_applied_valid = false;
++	if (mode == OV5647_ROI_MODE && ov5647_roi.enabled) {
++		ret = ov5647_roi_program(cis);
++		if (ret)
++			return ret;
++	}
+ 	ov5647_set_mode_data(cis->cis_data, mode);
+ 	ov5647_apply_exposure(cis);
+ 
+@@ -234,6 +242,10 @@
+ 	cis = to_cis(subdev);
+ 	FIMC_BUG(!cis);
+ 
++	ret = ov5647_roi_stream_check(cis);
++	if (ret)
++		return ret;
++
+ 	/* Continuous MIPI clock: only BUS_IDLE, no clock-lane gating. */
+ 	ret = ov5647_write(cis, OV5647_REG_MIPI_CTRL00, OV5647_MIPI_CTRL00_BUS_IDLE);
+ 	if (!ret)
+@@ -269,6 +281,15 @@
+ 	cis->cis_data->stream_on = false;
+ 	probe_info("%s: stream off\n", __func__);
+ 	return 0;
++}
++
++static int sensor_ov5647_cis_mode_change(struct v4l2_subdev *subdev, u32 mode)
++{
++	int ret;
++	mutex_lock(&ov5647_roi_lock);
++	ret = sensor_ov5647_cis_mode_change_unlocked(subdev, mode);
++	mutex_unlock(&ov5647_roi_lock);
++	return ret;
+ }
+ 
+ static struct is_cis_ops cis_ops = {
+@@ -341,8 +362,40 @@
+ 	v4l2_set_subdev_hostdata(subdev_cis, device);
+ 	snprintf(subdev_cis->name, V4L2_SUBDEV_NAME_SIZE, "cis-subdev.%d", cis->id);
+ 
++	ret = ov5647_roi_bind(device, sensor_peri->module);
++	if (ret) {
++		sensor_peri->subdev_cis = NULL;
++		cis->subdev = NULL;
++		kfree(cis->cis_data);
++		cis->cis_data = NULL;
++		i2c_set_clientdata(client, NULL);
++		kfree(subdev_cis);
++		return ret;
++	}
+ 	probe_info("%s: OV5647 bound to sensor instance %u, addr 0x%02x\n",
+ 		   __func__, sensor_instance, client->addr);
++	return 0;
++}
++
++static int cis_ov5647_remove(struct i2c_client *client)
++{
++	struct v4l2_subdev *subdev = i2c_get_clientdata(client);
++	struct is_cis *cis;
++	struct is_device_sensor_peri *peri;
++
++	ov5647_roi_unbind();
++	if (!subdev)
++		return 0;
++	cis = v4l2_get_subdevdata(subdev);
++	peri = container_of(cis, struct is_device_sensor_peri, cis);
++	v4l2_device_unregister_subdev(subdev);
++	peri->subdev_cis = NULL;
++	cis->subdev = NULL;
++	cis->cis_ops = NULL;
++	kfree(cis->cis_data);
++	cis->cis_data = NULL;
++	i2c_set_clientdata(client, NULL);
++	kfree(subdev);
+ 	return 0;
+ }
+ 
+@@ -360,6 +413,7 @@
+ 
+ static struct i2c_driver sensor_cis_ov5647_driver = {
+ 	.probe = cis_ov5647_probe,
++	.remove = cis_ov5647_remove,
+ 	.driver = {
+ 		.name = SENSOR_NAME,
+ 		.owner = THIS_MODULE,

@@ -1,0 +1,303 @@
+{
+  "conditions": "Same Debian E850, recorded 640x480 RGB/98 landmarks at 30fps, live DVS, 1920x1080 HDMI. Sequential bounded 35s replay. No new RGB capture.",
+  "scope": "Native observation to framebuffer draw return, excluding earlier sensor/transport delay and monitor scanout. Interval quantiles are not pooled.",
+  "results": {
+    "baseline": {
+      "hdmi_fps": 17.6,
+      "rgb_updates_fps": 17.6,
+      "layout_ms": 25.2,
+      "interval_p50_median_ms": 59.34,
+      "interval_p95_median_ms": 98.67,
+      "interval_draws_ms": [
+        57.80346820809248,
+        56.17977528089887,
+        57.142857142857146,
+        56.81818181818181,
+        56.81818181818181
+      ],
+      "observation_to_draw_complete_intervals_ms": [
+        [
+          24.39,
+          109.56
+        ],
+        [
+          73.29,
+          115.5
+        ],
+        [
+          58.52,
+          98.42
+        ],
+        [
+          55.81,
+          96.78
+        ],
+        [
+          59.34,
+          98.67
+        ],
+        [
+          59.51,
+          102.15
+        ],
+        [
+          60.48,
+          102.3
+        ]
+      ],
+      "tracebacks": false,
+      "stopped": true,
+      "max_overwritten_bins": 0
+    },
+    "rgb-process": {
+      "hdmi_fps": 30.0,
+      "rgb_updates_fps": 28.4,
+      "layout_ms": 27.7,
+      "interval_p50_median_ms": 77.94,
+      "interval_p95_median_ms": 166.55,
+      "interval_draws_ms": [
+        33.333333333333336,
+        33.44481605351171,
+        33.557046979865774,
+        32.78688524590164,
+        33.222591362126245
+      ],
+      "observation_to_draw_complete_intervals_ms": [
+        [
+          27.91,
+          134.75
+        ],
+        [
+          77.8,
+          162.23
+        ],
+        [
+          74.38,
+          224.91
+        ],
+        [
+          89.29,
+          177.56
+        ],
+        [
+          77.94,
+          133.09
+        ],
+        [
+          74.92,
+          166.55
+        ],
+        [
+          98.33,
+          164.02
+        ]
+      ],
+      "tracebacks": false,
+      "stopped": true,
+      "max_overwritten_bins": 0
+    },
+    "native-process": {
+      "hdmi_fps": 31.9,
+      "rgb_updates_fps": 28.8,
+      "layout_ms": 24.2,
+      "interval_p50_median_ms": 67.39,
+      "interval_p95_median_ms": 120.51,
+      "interval_draws_ms": [
+        31.347962382445143,
+        32.36245954692557,
+        32.25806451612903,
+        31.05590062111801,
+        31.05590062111801
+      ],
+      "observation_to_draw_complete_intervals_ms": [
+        [
+          25.97,
+          97.9
+        ],
+        [
+          76.18,
+          134.72
+        ],
+        [
+          67.71,
+          120.51
+        ],
+        [
+          77.84,
+          147.3
+        ],
+        [
+          67.39,
+          126.47
+        ],
+        [
+          60.92,
+          105.45
+        ],
+        [
+          62.03,
+          102.45
+        ]
+      ],
+      "tracebacks": false,
+      "stopped": true,
+      "max_overwritten_bins": 0
+    },
+    "ram-process": {
+      "hdmi_fps": 28.6,
+      "rgb_updates_fps": 27.0,
+      "layout_ms": 29.8,
+      "interval_p50_median_ms": 99.49,
+      "interval_p95_median_ms": 179.83,
+      "interval_draws_ms": [
+        34.129692832764505,
+        34.96503496503497,
+        34.96503496503497,
+        34.72222222222222,
+        35.08771929824562
+      ],
+      "observation_to_draw_complete_intervals_ms": [
+        [
+          30.59,
+          129.33
+        ],
+        [
+          112.22,
+          219.49
+        ],
+        [
+          120.08,
+          220.41
+        ],
+        [
+          153.49,
+          265.97
+        ],
+        [
+          75.25,
+          137.82
+        ],
+        [
+          99.49,
+          179.83
+        ],
+        [
+          79.06,
+          177.08
+        ]
+      ],
+      "tracebacks": false,
+      "stopped": true,
+      "max_overwritten_bins": 0
+    },
+    "isolated-process": {
+      "hdmi_fps": 28.2,
+      "rgb_updates_fps": 27.0,
+      "layout_ms": 29.2,
+      "interval_p50_median_ms": 709.1,
+      "interval_p95_median_ms": 798.02,
+      "interval_draws_ms": [
+        35.46099290780142,
+        35.714285714285715,
+        35.46099290780142,
+        36.101083032490976,
+        35.3356890459364
+      ],
+      "observation_to_draw_complete_intervals_ms": [
+        [
+          29.78,
+          165.3
+        ],
+        [
+          143.93,
+          276.63
+        ],
+        [
+          279.66,
+          486.18
+        ],
+        [
+          509.94,
+          641.88
+        ],
+        [
+          709.1,
+          798.02
+        ],
+        [
+          880.44,
+          1013.99
+        ],
+        [
+          1234.1,
+          1330.42
+        ]
+      ],
+      "tracebacks": false,
+      "stopped": true,
+      "max_overwritten_bins": 1
+    },
+    "cached-process": {
+      "hdmi_fps": 43.2,
+      "rgb_updates_fps": 28.7,
+      "layout_ms": 15.7,
+      "interval_p50_median_ms": 61.34,
+      "interval_p95_median_ms": 126.91,
+      "interval_draws_ms": [
+        24.213075060532688,
+        22.727272727272727,
+        23.31002331002331,
+        23.148148148148145,
+        22.52252252252252
+      ],
+      "observation_to_draw_complete_intervals_ms": [
+        [
+          28.18,
+          114.63
+        ],
+        [
+          59.55,
+          112.29
+        ],
+        [
+          60.06,
+          112.98
+        ],
+        [
+          55.36,
+          112.04
+        ],
+        [
+          61.34,
+          139.45
+        ],
+        [
+          61.97,
+          140.68
+        ],
+        [
+          63.66,
+          126.91
+        ]
+      ],
+      "tracebacks": false,
+      "stopped": true,
+      "max_overwritten_bins": 0
+    }
+  },
+  "gpu": {
+    "device": "Mali-G52 r0p0",
+    "iterations": 24,
+    "gpu_median_ms": {
+      "upload": 5.286318499884146,
+      "kernel_finish": 8.963711500200588,
+      "download": 6.566361000068355,
+      "total": 20.666101500182776
+    },
+    "gpu_p95_total_ms": 24.53771419984605,
+    "native_cpu_median_ms": 11.800659499840549,
+    "native_cpu_p95_ms": 11.877880650104089,
+    "pixels_equal": true,
+    "scope": "1920x1080 base layout in RAM, no HUD or framebuffer scanout"
+  }
+}

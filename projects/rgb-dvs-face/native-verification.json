@@ -1,0 +1,8 @@
+{
+  "scope": "WSL host-only synthetic checks; no board or camera access; not board speed measurements",
+  "roi_contract": "passed: alignment, bounds, integer overflow and valid rectangles",
+  "native_renderer": "passed: exact NumPy parity, padded stride, negative stride, dirty HUD and early priority HUD",
+  "native_dvs_helpers": "passed: polygon/count/tracker parity, two-worker concurrency, ordered output, bounded queue, reset and shutdown",
+  "rgb_subprocess": "passed: coherent latest-only handoff, profile reset and teardown",
+  "native_artifacts_published": false
+}

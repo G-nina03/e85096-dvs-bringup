@@ -1,3 +1,15 @@
+# 최종 RGB–DVS 얼굴 부위 분석 (2026-12-21)
+
+**최종 구성은 PC CPU/ONNX 추론 + E850 두 보드의 수신·DVS 분석·HDMI 출력입니다.**
+
+- [교수님 검토용 소스 안내](projects/rgb-dvs-face/REVIEWER-GUIDE.ko.md)
+- [최종 구성과 측정 결과](projects/rgb-dvs-face/README.md)
+- [재현 절차](projects/rgb-dvs-face/REPRODUCE.ko.md), [누락된 의존성과 검증 범위](projects/rgb-dvs-face/DEPENDENCIES.md)
+
+자체 소스와 합성 검사는 공개용으로 정리했으며 얼굴 영상·키·암호·모델 바이너리는 제외했습니다. 확장 DVS 디코더의 정확한 원본은 PC 보존 자료에 없어 새 보드 완전 재현의 남은 조건으로 기록했습니다. 아래의 기존 문서는 bring-up 당시 이력입니다.
+
+---
+
 # 📘 Lab PC 환경 구성 · 연구 및 개발 기록
 
 > **[📖 Notion 연구 노트 바로가기](https://app.notion.com/p/Lab-PC-416138d9b6e180f78931d063bb8d69d3)**

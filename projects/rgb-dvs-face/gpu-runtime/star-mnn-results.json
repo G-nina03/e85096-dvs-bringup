@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-18",
+  "sample": "OpenFace 89.jpg fixed RetinaFace crop",
+  "input_nchw": [
+    1,
+    3,
+    256,
+    256
+  ],
+  "runs": 5,
+  "warmup": 1,
+  "timing_includes": [
+    "input_refresh",
+    "inference",
+    "output_readback"
+  ],
+  "timing_excludes": [
+    "initialization",
+    "ssh",
+    "file_transfer"
+  ],
+  "accuracy_limit_crop_euclidean_px": 0.25,
+  "gpu": "Mali-G52 1 core r0p0 (Panfrost)",
+  "runtime": "MNN 3.0.4 GLES, project patches",
+  "gpu_convolutions": 213,
+  "cpu_fallback": true,
+  "board_cpu_fp32": {
+    "max_crop_error_px": 0.000393857,
+    "threads": 4,
+    "median_ms": 1341.274
+  },
+  "board_gpu_fp32": {
+    "max_crop_error_px": 8.47E-05,
+    "median_ms": 3903.95
+  },
+  "board_gpu_fp16": {
+    "max_crop_error_px": 0.046395314,
+    "median_ms": 3573.865
+  },
+  "board_gpu_fp16_im2col": {
+    "max_crop_error_px": 0.039555806,
+    "median_ms": 4161.036
+  },
+  "model_sha256": "3933c8fb904f1889bb33173d42dd6420a19c8b8dde37e9042b1fff8e187453ee",
+  "runtime_archive_sha256": "fe82b92328a0c81626497cfcc1f0ea189780be685152e768594387f64f818fa8",
+  "npu": {
+    "physical_population_verified": false,
+    "enumerated": false,
+    "sdk_found": false,
+    "design": "U18 GTI SPR5801S"
+  },
+  "live_backend": "PC ONNX CPU, 2 threads",
+  "live_resumed": {
+    "coordinate_update_median_seconds": 0.22,
+    "log": "logs/openface-onnx-resumed-20261218-143308.log",
+    "ov_preview_updates_per_second": 12.5,
+    "reliable_landmarks_max": 98,
+    "sample_checkpoint": 60,
+    "reliable_landmarks_min": 97,
+    "star_median_ms": 187,
+    "hdmi_draws_per_second_range": [
+      24,
+      27
+    ]
+  }
+}

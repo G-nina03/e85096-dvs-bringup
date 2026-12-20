@@ -1,0 +1,136 @@
+{
+  "conditions": "Recorded RGB/landmarks replay + live DVS. No new face images saved.",
+  "interpretation": "Pipeline stage timing, not physical action-to-HDMI latency or face accuracy",
+  "results": {
+    "inline": {
+      "hdmi_fps_intervals": [
+        32.4,
+        8.4,
+        5.9,
+        8.6,
+        6.1,
+        6.2,
+        6.0
+      ],
+      "steady_hdmi_fps_median": 6.15,
+      "steady_draw_period_ms": 162.60162601626016,
+      "native_buffers_per_s_median": 37.75,
+      "native_observation_to_draw_interval_quantiles_ms": [],
+      "max_overwritten_bins": null,
+      "bounded_test_stopped": true,
+      "python_traceback": false
+    },
+    "thread_first": {
+      "hdmi_fps_intervals": [
+        34.0,
+        10.5,
+        11.1,
+        11.3,
+        10.6,
+        10.1,
+        10.5
+      ],
+      "steady_hdmi_fps_median": 10.55,
+      "steady_draw_period_ms": 94.78672985781989,
+      "native_buffers_per_s_median": 38.0,
+      "native_observation_to_draw_interval_quantiles_ms": [],
+      "max_overwritten_bins": null,
+      "bounded_test_stopped": true,
+      "python_traceback": false
+    },
+    "process": {
+      "hdmi_fps_intervals": [
+        32.5,
+        17.7,
+        17.5,
+        17.6,
+        17.5,
+        17.7,
+        17.7
+      ],
+      "steady_hdmi_fps_median": 17.65,
+      "steady_draw_period_ms": 56.657223796033996,
+      "native_buffers_per_s_median": 38.0,
+      "native_observation_to_draw_interval_quantiles_ms": [
+        [
+          20.89,
+          78.95
+        ],
+        [
+          36.59,
+          91.14
+        ],
+        [
+          32.19,
+          79.87
+        ],
+        [
+          32.14,
+          76.81
+        ],
+        [
+          31.0,
+          75.48
+        ],
+        [
+          35.64,
+          75.28
+        ],
+        [
+          40.82,
+          84.22
+        ]
+      ],
+      "max_overwritten_bins": 0,
+      "bounded_test_stopped": true,
+      "python_traceback": false
+    },
+    "process_shallow_queue": {
+      "hdmi_fps_intervals": [
+        36.6,
+        18.1,
+        17.6,
+        17.3,
+        17.6,
+        17.3,
+        17.4
+      ],
+      "steady_hdmi_fps_median": 17.5,
+      "steady_draw_period_ms": 57.142857142857146,
+      "native_buffers_per_s_median": 38.0,
+      "native_observation_to_draw_interval_quantiles_ms": [
+        [
+          18.61,
+          72.34
+        ],
+        [
+          31.08,
+          73.14
+        ],
+        [
+          33.21,
+          77.93
+        ],
+        [
+          35.39,
+          80.49
+        ],
+        [
+          29.74,
+          69.15
+        ],
+        [
+          39.76,
+          83.38
+        ],
+        [
+          34.2,
+          95.85
+        ]
+      ],
+      "max_overwritten_bins": 0,
+      "bounded_test_stopped": true,
+      "python_traceback": false
+    }
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "version": 1,
+  "method": "circle-grid intrinsic and stereo calibration",
+  "rgb_profile": "sensor-roi-v1:320,120,1280,960",
+  "rgb_size": [
+    640,
+    480
+  ],
+  "dvs_size": [
+    480,
+    360
+  ],
+  "dvs_vertical_flip": true,
+  "pattern": "4x11 asymmetric circles, 13.5 mm pitch",
+  "files": [
+    {
+      "file": "pair-001.npz",
+      "point_count": 44,
+      "mode": [
+        "time-surface",
+        [
+          150,
+          3,
+          9,
+          0.5
+        ],
+        0.334
+      ],
+      "profile": "sensor-roi-v1:320,120,1280,960",
+      "timestamp": 6558.66908875
+    },
+    {
+      "file": "pair-002.npz",
+      "point_count": 44,
+      "mode": [
+        "time-surface",
+        [
+          150,
+          3,
+          9,
+          0.3
+        ],
+        0.458
+      ],
+      "profile": "sensor-roi-v1:320,120,1280,960",
+      "timestamp": 6563.144794886
+    },
+    {
+      "file": "pair-003.npz",
+      "point_count": 44,
+      "mode": [
+        "time-surface",
+        [
+          150,
+          3,
+          9,
+          0.5
+        ],
+        0.275
+      ],
+      "profile": "sensor-roi-v1:320,120,1280,960",
+      "timestamp": 6567.60555764
+    },
+    {
+      "file": "pair-004.npz",
+      "point_count": 44,
+      "mode": [
+        "polarity-color",
+        [
+          100,
+          3,
+          9,
+          0.5
+        ],
+        0.268
+      ],
+      "profile": "sensor-roi-v1:320,120,1280,960",
+      "timestamp": 6572.018531891
+    },
+    {
+      "file": "pair-005.npz",
+      "point_count": 44,
+      "mode": [
+        "time-surface",
+        [
+          100,
+          3,
+          9,
+          0.5
+        ],
+        0.375
+      ],
+      "profile": "sensor-roi-v1:320,120,1280,960",
+      "timestamp": 6576.484422256
+    },
+    {
+      "file": "pair-006.npz",
+      "point_count": 44,
+      "mode": [
+        "time-surface",
+        [
+          150,
+          3,
+          9,
+          0.5
+        ],
+        0.297
+      ],
+      "profile": "sensor-roi-v1:320,120,1280,960",
+      "timestamp": 6580.933145384
+    },
+    {
+      "file": "pair-007.npz",
+      "point_count": 44,
+      "mode": [
+        "time-surface",
+        [
+          150,
+          3,
+          9,
+          0.5
+        ],
+        0.313
+      ],
+      "profile": "sensor-roi-v1:320,120,1280,960",
+      "timestamp": 6585.336581275
+    },
+    {
+      "file": "pair-008.npz",
+      "point_count": 44,
+      "mode": [
+        "time-surface",
+        [
+          150,
+          3,
+          9,
+          0.5
+        ],
+        0.506
+      ],
+      "profile": "sensor-roi-v1:320,120,1280,960",
+      "timestamp": 6594.505924753
+    },
+    {
+      "file": "pair-009.npz",
+      "point_count": 44,
+      "mode": [
+        "time-surface",
+        [
+          150,
+          3,
+          9,
+          0.3
+        ],
+        0.884
+      ],
+      "profile": "sensor-roi-v1:320,120,1280,960",
+      "timestamp": 6603.367119086
+    },
+    {
+      "file": "pair-010.npz",
+      "point_count": 44,
+      "mode": [
+        "time-surface",
+        [
+          150,
+          3,
+          7,
+          0.3
+        ],
+        0.654
+      ],
+      "profile": "sensor-roi-v1:320,120,1280,960",
+      "timestamp": 6699.654291379
+    },
+    {
+      "file": "pair-011.npz",
+      "point_count": 29,
+      "mode": [
+        "guided",
+        "time",
+        0.8681178092956543
+      ],
+      "profile": "sensor-roi-v1:320,120,1280,960",
+      "timestamp": 6944.887305427
+    },
+    {
+      "file": "pair-012.npz",
+      "point_count": 30,
+      "mode": [
+        "guided",
+        "time",
+        0.4336110055446625
+      ],
+      "profile": "sensor-roi-v1:320,120,1280,960",
+      "timestamp": 6954.110406899
+    },
+    {
+      "file": "pair-013.npz",
+      "point_count": 24,
+      "mode": [
+        "guided",
+        "time",
+        0.9008230566978455
+      ],
+      "profile": "sensor-roi-v1:320,120,1280,960",
+      "timestamp": 6958.743104697
+    },
+    {
+      "file": "pair-014.npz",
+      "point_count": 24,
+      "mode": [
+        "guided",
+        "time",
+        0.7815526723861694
+      ],
+      "profile": "sensor-roi-v1:320,120,1280,960",
+      "timestamp": 6963.117078418
+    },
+    {
+      "file": "pair-015.npz",
+      "point_count": 23,
+      "mode": [
+        "guided",
+        "time",
+        1.0189226865768433
+      ],
+      "profile": "sensor-roi-v1:320,120,1280,960",
+      "timestamp": 6972.367827988
+    },
+    {
+      "file": "pair-016.npz",
+      "point_count": 31,
+      "mode": [
+        "guided",
+        "polarity-color",
+        0.42120829224586487
+      ],
+      "profile": "sensor-roi-v1:320,120,1280,960",
+      "timestamp": 6976.919410785
+    }
+  ],
+  "stereo_fit_rms_px": 2.0532892175005677,
+  "held_out": [
+    {
+      "file": "pair-004.npz",
+      "rms_px": 2.99273943901062,
+      "p95_px": 4.403578066825867,
+      "max_px": 5.911731719970703,
+      "rgb_depth_mm": 448.09855230089084
+    },
+    {
+      "file": "pair-008.npz",
+      "rms_px": 2.770536184310913,
+      "p95_px": 4.503886938095093,
+      "max_px": 4.943586826324463,
+      "rgb_depth_mm": 473.7683572008784
+    },
+    {
+      "file": "pair-012.npz",
+      "rms_px": 3.899057149887085,
+      "p95_px": 5.754043531417847,
+      "max_px": 6.178713798522949,
+      "rgb_depth_mm": 792.7924851803241
+    },
+    {
+      "file": "pair-016.npz",
+      "rms_px": 3.9959466457366943,
+      "p95_px": 5.385780334472656,
+      "max_px": 5.5807061195373535,
+      "rgb_depth_mm": 724.2333780388695
+    }
+  ],
+  "held_out_depth_span_mm": 344.69393287943325,
+  "validation_passed": true,
+  "rgb_exposure_synchronized": false,
+  "rgb_K": [
+    [
+      616.4920281838894,
+      0.0,
+      365.92987439231734
+    ],
+    [
+      0.0,
+      617.5584441013021,
+      221.263494017679
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "rgb_distortion": [
+    -0.34421477663940425,
+    0.11999661549362621,
+    -0.004383221593289764,
+    0.00016012637376749267,
+    0.09380439555108012
+  ],
+  "event_K": [
+    [
+      717.1146382926215,
+      0.0,
+      268.4650473476575
+    ],
+    [
+      0.0,
+      672.1152748039077,
+      114.55413898072761
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "event_distortion": [
+    -0.6662229759083755,
+    0.07602960971103406,
+    0.08208337731220547,
+    -0.013625691633402782,
+    0.34187831691020004
+  ],
+  "rgb_to_event_R": [
+    [
+      0.9865206662246605,
+      0.1628915137623834,
+      0.015599033811460624
+    ],
+    [
+      -0.16357015081896234,
+      0.9789097826502607,
+      0.12239462076693178
+    ],
+    [
+      0.004666998255167408,
+      -0.12329635913447892,
+      0.9923589204272151
+    ]
+  ],
+  "rgb_to_event_T_mm": [
+    10.041346004759463,
+    -13.547921703581428,
+    80.67149832198875
+  ],
+  "installed": false
+}

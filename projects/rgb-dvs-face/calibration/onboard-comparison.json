@@ -1,0 +1,31 @@
+{
+  "input": "Same three saved approved RGB images, normal JPEG transport; no new face recording",
+  "pc": {
+    "face_update_interval_s": 0.266,
+    "face_updates_per_s": 3.7593984962406015,
+    "retina_ms": 15.0,
+    "star_ms": 203.0,
+    "multitask_ms": 31.0,
+    "draws_per_s": 49.6,
+    "rgb_updates_per_s": 20.1,
+    "windows": 9
+  },
+  "boards": {
+    "face_update_interval_s": 1.3247508045005816,
+    "face_updates_per_s": 0.754858949020975,
+    "star_ms": 1252.3675760003243,
+    "star_pre_ms": 62.16959500034136,
+    "ov_compute_ms": 222.05463399586733,
+    "draws_per_s": 47.2,
+    "rgb_updates_per_s": 18.3,
+    "windows": 5
+  },
+  "new_anchor_interval_ratio": 4.980266182333013,
+  "caveats": [
+    "DVS was live in both phases; its events were not identical replay inputs.",
+    "Different devices and FP16 GPU/storage versus PC FP32; numerical checks are not accuracy validation.",
+    "Initialization and tuning excluded from steady-state anchor intervals.",
+    "HDMI draw rate, RGB tracking rate and neural anchor rate are different.",
+    "No physical camera-motion-to-monitor latency measurement."
+  ]
+}

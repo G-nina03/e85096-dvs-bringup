@@ -1,0 +1,19 @@
+{
+  "roi": [
+    320,
+    120,
+    1280,
+    960
+  ],
+  "fps_mode": 30,
+  "profile": "sensor-roi-v1:320,120,1280,960",
+  "sensor_output": [
+    1280,
+    960
+  ],
+  "processing_canvas": [
+    640,
+    480
+  ],
+  "restarted": false
+}

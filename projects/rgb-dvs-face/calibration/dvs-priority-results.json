@@ -1,0 +1,190 @@
+{
+  "conditions": "35s recorded RGB/98 landmarks replay at 30fps plus live DVS, 1920x1080 HDMI. No new face photos used. Exclude first two 5s startup intervals. Sequential trials; live DVS scene is not identical replay.",
+  "scope": "Native bin observation to framebuffer draw completion; excludes earlier sensor/transport and monitor scanout. Median of interval quantiles, not pooled quantiles.",
+  "results": {
+    "before": {
+      "hdmi_fps_median": 43.4,
+      "observation_to_draw_p50_ms": 59.15,
+      "observation_to_draw_p95_ms": 133.26,
+      "interval_quantiles_ms": [
+        [
+          55.26,
+          119.27
+        ],
+        [
+          59.15,
+          134.91
+        ],
+        [
+          58.66,
+          133.26
+        ],
+        [
+          86.26,
+          158.51
+        ],
+        [
+          61.28,
+          132.27
+        ]
+      ],
+      "max_ring_overwrites": 0,
+      "stopped": true,
+      "traceback": false
+    },
+    "thread_handoff_rejected": {
+      "hdmi_fps_median": 43.7,
+      "observation_to_draw_p50_ms": 135.82,
+      "observation_to_draw_p95_ms": 192.0,
+      "interval_quantiles_ms": [
+        [
+          133.5,
+          192.0
+        ],
+        [
+          108.56,
+          170.31
+        ],
+        [
+          141.71,
+          240.66
+        ],
+        [
+          138.23,
+          179.58
+        ],
+        [
+          135.82,
+          209.39
+        ]
+      ],
+      "max_ring_overwrites": 0,
+      "stopped": true,
+      "traceback": false
+    },
+    "pipe_pool_rejected": {
+      "hdmi_fps_median": 43.2,
+      "observation_to_draw_p50_ms": 1250.32,
+      "observation_to_draw_p95_ms": 1415.58,
+      "interval_quantiles_ms": [
+        [
+          1176.6,
+          1388.59
+        ],
+        [
+          1339.33,
+          1428.75
+        ],
+        [
+          930.81,
+          1415.58
+        ],
+        [
+          1250.32,
+          1411.39
+        ],
+        [
+          1340.79,
+          1435.68
+        ]
+      ],
+      "max_ring_overwrites": 27,
+      "stopped": true,
+      "traceback": false
+    },
+    "shared_workers": {
+      "hdmi_fps_median": 42.5,
+      "observation_to_draw_p50_ms": 48.0,
+      "observation_to_draw_p95_ms": 81.84,
+      "interval_quantiles_ms": [
+        [
+          48.0,
+          81.18
+        ],
+        [
+          46.69,
+          83.06
+        ],
+        [
+          50.4,
+          81.84
+        ],
+        [
+          46.25,
+          73.17
+        ],
+        [
+          48.47,
+          87.62
+        ]
+      ],
+      "max_ring_overwrites": 0,
+      "stopped": true,
+      "traceback": false
+    },
+    "shared_workers_nose": {
+      "hdmi_fps_median": 39.8,
+      "observation_to_draw_p50_ms": 50.75,
+      "observation_to_draw_p95_ms": 86.66,
+      "interval_quantiles_ms": [
+        [
+          50.75,
+          87.74
+        ],
+        [
+          55.49,
+          87.37
+        ],
+        [
+          52.68,
+          86.66
+        ],
+        [
+          48.97,
+          81.35
+        ],
+        [
+          49.97,
+          85.3
+        ]
+      ],
+      "max_ring_overwrites": 0,
+      "stopped": true,
+      "traceback": false
+    },
+    "shared_boost_early": {
+      "hdmi_fps_median": 43.2,
+      "observation_to_draw_p50_ms": 45.51,
+      "observation_to_draw_p95_ms": 77.74,
+      "interval_quantiles_ms": [
+        [
+          52.0,
+          85.44
+        ],
+        [
+          46.52,
+          80.97
+        ],
+        [
+          45.51,
+          77.74
+        ],
+        [
+          44.88,
+          77.19
+        ],
+        [
+          42.85,
+          66.94
+        ]
+      ],
+      "max_ring_overwrites": 0,
+      "stopped": true,
+      "traceback": false
+    }
+  },
+  "improvement_percent": {
+    "observation_to_draw_p50_ms": 23.060016906170755,
+    "observation_to_draw_p95_ms": 41.662914603031666
+  }
+}
