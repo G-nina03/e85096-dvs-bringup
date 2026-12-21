@@ -2,7 +2,7 @@
 
 **최종 구성은 PC CPU/ONNX 추론 + E850 두 보드의 수신·DVS 분석·HDMI 출력입니다.**
 
-- [교수님 검토용 소스 안내](projects/rgb-dvs-face/REVIEWER-GUIDE.ko.md)
+- [제출용 소스 안내](projects/rgb-dvs-face/REVIEWER-GUIDE.ko.md)
 - [최종 구성과 측정 결과](projects/rgb-dvs-face/README.md)
 - [재현 절차](projects/rgb-dvs-face/REPRODUCE.ko.md), [누락된 의존성과 검증 범위](projects/rgb-dvs-face/DEPENDENCIES.md)
 

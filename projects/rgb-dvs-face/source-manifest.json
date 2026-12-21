@@ -846,8 +846,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 4079,
-    "sha256": "cb3858760d6a998175089719f9cfe3e039b4da26ac688b1ca60fa75c256b6c24"
+    "bytes": 4086,
+    "sha256": "e85cf4e6bb91bc26d9e1fb81e66573300e5bdf0a9cd3294911f7e4d0a019412b"
   },
   {
     "path": "REPRODUCE.ko.md",
@@ -861,8 +861,8 @@
   },
   {
     "path": "REVIEWER-GUIDE.ko.md",
-    "bytes": 4186,
-    "sha256": "9a6e9e84d11f3e5c5bee1a7675d514f1bf14c921a48fc6d2646aed766dcad6b7"
+    "bytes": 4176,
+    "sha256": "8cbf03e34cd881b12eb6977533913edac97620a4a7e5c99e0bc94d609c03a1ef"
   },
   {
     "path": "sensor-roi/abi-report.py",

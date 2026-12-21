@@ -2,7 +2,7 @@
 
 OV5647 영상에서 OpenFace 3.0으로 얼굴 부위의 위치를 구하고, DVS 이벤트를 그 부위에 대응시켜 움직임 활동을 표시하는 연구용 시연이다. **최종 추론은 PC CPU에서 실행**하며, 두 E850 보드가 카메라 수신·추적·DVS 분석·HDMI 출력을 담당한다. 새로운 모델을 학습한 결과가 아니라 공개 사전학습 모델의 재현과 시스템 통합 결과다.
 
-교수님 검토는 [REVIEWER-GUIDE.ko.md](REVIEWER-GUIDE.ko.md), 환경 준비는 [REPRODUCE.ko.md](REPRODUCE.ko.md), 재현 의존성의 확인 범위는 [DEPENDENCIES.md](DEPENDENCIES.md)부터 읽는다. 이 디렉터리는 2026-12-21에 로컬 최종 소스에서 선별한 공개용 묶음이다. 상위 저장소의 기존 bring-up 이력은 보존했다.
+제출용 소스 안내는 [REVIEWER-GUIDE.ko.md](REVIEWER-GUIDE.ko.md), 환경 준비는 [REPRODUCE.ko.md](REPRODUCE.ko.md), 재현 의존성의 확인 범위는 [DEPENDENCIES.md](DEPENDENCIES.md)부터 읽는다. 이 디렉터리는 2026-12-21에 로컬 최종 소스에서 선별한 공개용 묶음이다. 상위 저장소의 기존 bring-up 이력은 보존했다.
 
 ```mermaid
 flowchart LR
